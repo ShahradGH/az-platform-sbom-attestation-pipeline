@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      .title { font: 700 30px 'Segoe UI', system-ui, sans-serif; fill: #f8fafc; }
+      .subtitle { font: 400 17px 'Segoe UI', system-ui, sans-serif; fill: #94a3b8; }
+      .actor { font: 700 16px 'Segoe UI', system-ui, sans-serif; fill: #f1f5f9; text-anchor: middle; }
+      .actor-sub { font: 400 12px 'Cascadia Code', Consolas, monospace; fill: #7dd3fc; text-anchor: middle; }
+      .msg { font: 600 14px 'Segoe UI', system-ui, sans-serif; fill: #e2e8f0; }
+      .proto { font: 600 12px 'Cascadia Code', Consolas, monospace; fill: #38bdf8; }
+      .branch-title { font: 700 14px 'Segoe UI', system-ui, sans-serif; fill: #f8fafc; }
+    </style>
+    <marker id="arr-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arr-e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ef4444"/>
+    </marker>
+    <marker id="arr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#0a1128"/>
+  <text x="64" y="64" class="title">Admission Gate &amp; AI VEX Reachability Sequence Flow</text>
+  <text x="64" y="94" class="subtitle">Deterministic Cryptographic Verification, Prompt-Injection Quarantine, and Human-in-the-Loop VEX Attestation</text>
+
+  <!-- Actors & Lifelines -->
+  <g>
+    <rect x="75" y="130" width="230" height="72" rx="8" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+    <text x="190" y="162" class="actor">CI OIDC Runner</text>
+    <text x="190" y="184" class="actor-sub">GitHub / Azure DevOps</text>
+    <line x1="190" y1="202" x2="190" y2="990" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="365" y="130" width="230" height="72" rx="8" fill="#172554" stroke="#f59e0b" stroke-width="2"/>
+    <text x="480" y="162" class="actor">Key Vault HSM</text>
+    <text x="480" y="184" class="actor-sub">Notation v2 Signer</text>
+    <line x1="480" y1="202" x2="480" y2="990" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="655" y="130" width="230" height="72" rx="8" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+    <text x="770" y="162" class="actor">ACR OCI Referrers</text>
+    <text x="770" y="184" class="actor-sub">172.20.4.15 (Private)</text>
+    <line x1="770" y1="202" x2="770" y2="990" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="945" y="130" width="250" height="72" rx="8" fill="#172554" stroke="#a855f7" stroke-width="2"/>
+    <text x="1070" y="162" class="actor">AI VEX Triage Agent</text>
+    <text x="1070" y="184" class="actor-sub">Invoke-SbomVexTriage.ps1</text>
+    <line x1="1070" y1="202" x2="1070" y2="990" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="1255" y="130" width="240" height="72" rx="8" fill="#172554" stroke="#6366f1" stroke-width="2"/>
+    <text x="1375" y="162" class="actor">Teams AppSec Loop</text>
+    <text x="1375" y="184" class="actor-sub">Graph v2.x Adaptive Card</text>
+    <line x1="1375" y1="202" x2="1375" y2="990" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="1555" y="130" width="270" height="72" rx="8" fill="#172554" stroke="#10b981" stroke-width="2"/>
+    <text x="1690" y="162" class="actor">AKS Ratify Webhook</text>
+    <text x="1690" y="184" class="actor-sub">172.20.8.0/22 Admission</text>
+    <line x1="1690" y1="202" x2="1690" y2="990" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+  </g>
+
+  <!-- Step 1: Push Digest + SBOM -->
+  <line x1="190" y1="255" x2="770" y2="255" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arr-c)"/>
+  <text x="215" y="244" class="msg">1. Push immutable @sha256 digest + CycloneDX SBOM (quarantined)</text>
+  <text x="215" y="274" class="proto">ORAS OCI 1.1 Referrers | OIDC Federated Token</text>
+
+  <!-- Step 2: Sign with HSM -->
+  <line x1="190" y1="325" x2="480" y2="325" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arr-a)"/>
+  <text x="215" y="314" class="msg">2. Request Notation v2 X.509 signature</text>
+  <line x1="480" y1="365" x2="770" y2="365" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arr-a)"/>
+  <text x="505" y="354" class="msg">3. Attach cncf.notary.signature referrer (&lt; 45 ms HSM)</text>
+
+  <!-- Step 4: Trigger AI VEX Triage -->
+  <line x1="770" y1="435" x2="1070" y2="435" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arr-c)"/>
+  <text x="790" y="424" class="msg">4. Stream SBOM + CVE + Call-Graph/eBPF evidence</text>
+
+  <!-- Alt Box: Epistemic & Injection Gates -->
+  <rect x="920" y="465" width="600" height="245" rx="10" fill="#0f172a" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="940" y="492" class="branch-title">ALT: Epistemic &amp; Prompt-Injection Guardrails</text>
+
+  <line x1="1070" y1="530" x2="1375" y2="530" stroke="#ef4444" stroke-width="2.5" marker-end="url(#arr-r)"/>
+  <text x="1090" y="518" class="msg">5a. Injection or Reachable Critical CVE</text>
+  <text x="1090" y="548" class="proto">QUARANTINE / BLOCK_ADMISSION</text>
+
+  <line x1="1070" y1="600" x2="1375" y2="600" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arr-a)"/>
+  <text x="1090" y="588" class="msg">5b. Confidence &lt; 0.85 or Dynamic Reflection</text>
+  <text x="1090" y="618" class="proto">ABSTAIN_APPSEC_TRIAGE (Graph Adaptive Card)</text>
+
+  <line x1="1070" y1="670" x2="1375" y2="670" stroke="#10b981" stroke-width="2.5" marker-end="url(#arr-e)"/>
+  <text x="1090" y="658" class="msg">5c. Unreachable Transitive (Conf &gt;= 0.85)</text>
+  <text x="1090" y="688" class="proto">AUTO_DRAFT_VEX_PENDING_ATTESTATION</text>
+
+  <!-- Step 6: AppSec Sign-off & Attach OpenVEX -->
+  <line x1="1375" y1="765" x2="770" y2="765" stroke="#10b981" stroke-width="2.5" marker-end="url(#arr-e)"/>
+  <text x="805" y="754" class="msg">6. AppSec signs OpenVEX (not_affected) &amp; attaches to ACR Referrers</text>
+
+  <!-- Step 7: AKS Ratify Verification -->
+  <line x1="1690" y1="840" x2="770" y2="840" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arr-c)"/>
+  <text x="805" y="829" class="msg">7. Test-AcrNotationSignature + Ratify verifies Digest + Sig + SBOM + VEX</text>
+
+  <line x1="770" y1="910" x2="1690" y2="910" stroke="#10b981" stroke-width="2.5" marker-end="url(#arr-e)"/>
+  <text x="805" y="899" class="msg">8. PERMIT_VERIFIED_CONTAINER_ADMISSION (&lt; 120 ms p95)</text>
+  <text x="805" y="928" class="proto">Zero-Trust Admission Granted | Logged to Sentinel AKSAudit</text>
+
+  <text x="64" y="1038" class="subtitle">Contoso Sovereign Platform | Zero-Trust Supply Chain Sequence</text>
+</svg>

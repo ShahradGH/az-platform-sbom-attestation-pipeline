@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      .title { font: 700 30px 'Segoe UI', system-ui, sans-serif; fill: #f8fafc; }
+      .subtitle { font: 400 17px 'Segoe UI', system-ui, sans-serif; fill: #94a3b8; }
+      .zone-label { font: 700 15px 'Segoe UI', system-ui, sans-serif; fill: #38bdf8; letter-spacing: 1px; }
+      .box-title { font: 700 17px 'Segoe UI', system-ui, sans-serif; fill: #f1f5f9; }
+      .box-sub { font: 400 13px 'Segoe UI', system-ui, sans-serif; fill: #cbd5e1; }
+      .mono { font: 600 12px 'Cascadia Code', Consolas, monospace; fill: #7dd3fc; }
+      .badge { font: 700 12px 'Segoe UI', system-ui, sans-serif; fill: #0a1128; }
+      .edge-label { font: 600 13px 'Segoe UI', system-ui, sans-serif; fill: #e2e8f0; }
+    </style>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#0a1128"/>
+  <!-- Header -->
+  <text x="64" y="64" class="title">Cryptographic SBOM Attestation &amp; AI VEX Reachability Topology</text>
+  <text x="64" y="94" class="subtitle">Zero-Declarative-IaC Control Plane | ACR OCI 1.1 Referrers + Key Vault HSM + Foundry VEX Triage + AKS Ratify Admission</text>
+
+  <!-- Enclave 1: Build & Provenance Boundary -->
+  <rect x="64" y="135" width="430" height="840" rx="14" fill="#0f172a" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="86" y="168" class="zone-label">SLSA L3 BUILD &amp; SIGNING ENCLAVE</text>
+
+  <rect x="94" y="198" width="370" height="165" rx="10" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+  <text x="114" y="232" class="box-title">GitHub Actions OIDC Runner</text>
+  <text x="114" y="258" class="box-sub">Ephemeral isolated build (zero static secrets)</text>
+  <text x="114" y="284" class="mono">Artifact: @sha256:a1b2c3...def0</text>
+  <text x="114" y="308" class="mono">SBOM: CycloneDX 1.5 + SPDX 2.3</text>
+  <rect x="114" y="324" width="155" height="24" rx="4" fill="#38bdf8"/>
+  <text x="124" y="341" class="badge">OIDC FEDERATED JWT</text>
+
+  <rect x="94" y="425" width="370" height="175" rx="10" fill="#172554" stroke="#f59e0b" stroke-width="2"/>
+  <text x="114" y="459" class="box-title">Azure Key Vault Managed HSM</text>
+  <text x="114" y="485" class="box-sub">Notation v2 X.509 &amp; Cosign Hardware Root</text>
+  <text x="114" y="511" class="mono">kv-sovereign-signing.vault.azure.net</text>
+  <text x="114" y="535" class="mono">FIPS 140-3 Level 3 | Non-exportable key</text>
+  <rect x="114" y="553" width="190" height="24" rx="4" fill="#f59e0b"/>
+  <text x="124" y="570" class="badge">HSM SIGNING &lt; 45 ms</text>
+
+  <rect x="94" y="665" width="370" height="270" rx="10" fill="#111c38" stroke="#64748b" stroke-width="1.5"/>
+  <text x="114" y="700" class="box-title">PowerShell 7.4+ Control Plane</text>
+  <text x="114" y="726" class="box-sub">Deterministic REST orchestration (Zero Bicep)</text>
+  <text x="114" y="756" class="mono">Test-AcrNotationSignature.ps1</text>
+  <text x="114" y="782" class="mono">Invoke-AzRestMethod (ARM / ACR v2)</text>
+  <text x="114" y="808" class="mono">Test-ContainerSbomAdmissionPolicy.ps1</text>
+  <text x="114" y="842" class="box-sub">Hard Veto: Mutable tags, missing SBOM,</text>
+  <text x="114" y="864" class="box-sub">untrusted issuer, or Critical CVE &gt; 0</text>
+  <rect x="114" y="886" width="210" height="24" rx="4" fill="#10b981"/>
+  <text x="124" y="903" class="badge">ENTRA WORKLOAD IDENTITY</text>
+
+  <!-- Enclave 2: Private VNet 172.20.0.0/16 -->
+  <rect x="545" y="135" width="760" height="840" rx="14" fill="#0f172a" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="568" y="168" class="zone-label">HUB-SPOKE VNET (172.20.0.0/16) — PRIVATE ENDPOINTS ONLY</text>
+
+  <!-- ACR OCI Referrers Graph -->
+  <rect x="575" y="198" width="700" height="240" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="598" y="232" class="box-title">Azure Container Registry Premium (172.20.4.15)</text>
+  <text x="598" y="256" class="mono">acrcontoso.azurecr.io | OCI 1.1 Referrers Directed Acyclic Graph</text>
+
+  <rect x="598" y="280" width="195" height="130" rx="8" fill="#0f172a" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="612" y="308" class="box-title">Image Manifest</text>
+  <text x="612" y="332" class="mono">@sha256:a1b2c3...</text>
+  <text x="612" y="356" class="box-sub">Immutable Digest</text>
+  <text x="612" y="380" class="box-sub">Quarantine: Enabled</text>
+
+  <rect x="822" y="280" width="205" height="130" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="836" y="308" class="box-title">Notation v2 Sig</text>
+  <text x="836" y="332" class="mono">cncf.notary.signature</text>
+  <text x="836" y="356" class="box-sub">X.509 Chain Verified</text>
+  <text x="836" y="380" class="box-sub">ORAS Referrer Link</text>
+
+  <rect x="1055" y="280" width="195" height="130" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="1069" y="308" class="box-title">SBOM + OpenVEX</text>
+  <text x="1069" y="332" class="mono">cyclonedx + openvex</text>
+  <text x="1069" y="356" class="box-sub">Signed Attestations</text>
+  <text x="1069" y="380" class="box-sub">Reachability Proof</text>
+
+  <!-- AI VEX Reachability Triage Agent -->
+  <rect x="575" y="485" width="700" height="235" rx="10" fill="#172554" stroke="#a855f7" stroke-width="2"/>
+  <text x="598" y="519" class="box-title">AI Subcomponent: Foundry VEX Reachability Triage Agent</text>
+  <text x="598" y="544" class="mono">ai/Invoke-SbomVexTriage.ps1 | OpenVEX v0.2.0 Schema Tooling</text>
+
+  <rect x="598" y="566" width="205" height="130" rx="8" fill="#0f172a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="612" y="594" class="box-title">Injection Boundary</text>
+  <text x="612" y="618" class="box-sub">Sanitises NVD/OSV</text>
+  <text x="612" y="640" class="box-sub">CVE descriptions &amp;</text>
+  <text x="612" y="662" class="mono">QUARANTINE on match</text>
+
+  <rect x="822" y="566" width="215" height="130" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="836" y="594" class="box-title">Call-Graph + eBPF</text>
+  <text x="836" y="618" class="box-sub">Separates unreachable</text>
+  <text x="836" y="640" class="box-sub">transitive deps from</text>
+  <text x="836" y="662" class="mono">exploitable paths</text>
+
+  <rect x="1055" y="566" width="195" height="130" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="1069" y="594" class="box-title">Abstention Gate</text>
+  <text x="1069" y="618" class="box-sub">Confidence &lt; 0.85 or</text>
+  <text x="1069" y="640" class="box-sub">dynamic reflection:</text>
+  <text x="1069" y="662" class="mono">ABSTAIN_APPSEC</text>
+
+  <!-- AKS Private Cluster -->
+  <rect x="575" y="765" width="700" height="175" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+  <text x="598" y="799" class="box-title">AKS Private Cluster (172.20.8.0/22) — Ratify &amp; Gatekeeper Admission</text>
+  <text x="598" y="825" class="box-sub">Admission Webhook validates Notary signature + SBOM + OpenVEX before kubelet image pull</text>
+  <text x="598" y="854" class="mono">Policy: policies/ratify-gatekeeper-constraint.yaml | SLA: &lt; 120 ms p95</text>
+  <rect x="598" y="876" width="230" height="26" rx="4" fill="#10b981"/>
+  <text x="610" y="894" class="badge">PERMIT VERIFIED DIGEST</text>
+  <rect x="850" y="876" width="265" height="26" rx="4" fill="#ef4444"/>
+  <text x="862" y="894" class="badge">DENY UNSIGNED / UNATTESTED</text>
+
+  <!-- Enclave 3: Microsoft Graph & Sentinel -->
+  <rect x="1355" y="135" width="500" height="840" rx="14" fill="#0f172a" stroke="#6366f1" stroke-width="2"/>
+  <text x="1378" y="168" class="zone-label">GOVERNANCE, GRAPH &amp; SIEM</text>
+
+  <rect x="1385" y="198" width="440" height="310" rx="10" fill="#172554" stroke="#6366f1" stroke-width="2"/>
+  <text x="1408" y="232" class="box-title">Microsoft Graph v2.x AppSec Loop</text>
+  <text x="1408" y="258" class="mono">graph/Send-AppSecVexApproval.ps1</text>
+  <text x="1408" y="288" class="box-sub">POST /v1.0/teams/{id}/channels/{id}/messages</text>
+  <text x="1408" y="316" class="box-sub">Dispatches Adaptive Card v1.5 for:</text>
+  <text x="1408" y="342" class="mono">• AUTO_DRAFT_VEX_PENDING_ATTESTATION</text>
+  <text x="1408" y="366" class="mono">• ABSTAIN_APPSEC_TRIAGE</text>
+  <text x="1408" y="390" class="mono">• QUARANTINE_PROMPT_INJECTION</text>
+  <rect x="1408" y="425" width="250" height="26" rx="4" fill="#38bdf8"/>
+  <text x="1420" y="443" class="badge">HUMAN-IN-THE-LOOP SIGN-OFF</text>
+
+  <rect x="1385" y="560" width="440" height="380" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="1408" y="594" class="box-title">Azure Monitor &amp; Sentinel SIEM</text>
+  <text x="1408" y="620" class="mono">queries/Aks-UnsignedImage-Blocks.kql</text>
+  <text x="1408" y="652" class="box-sub">Correlates AKS Admission audit logs,</text>
+  <text x="1408" y="676" class="box-sub">ACR Referrer pulls, and AI VEX verdicts</text>
+  <text x="1408" y="712" class="mono">Table: AzureDiagnostics (AKSAudit)</text>
+  <text x="1408" y="738" class="mono">Table: ContainerRegistryRepositoryEvents</text>
+  <text x="1408" y="764" class="mono">Alert: Unsigned / Mutable Tag Attempt</text>
+  <rect x="1408" y="810" width="220" height="26" rx="4" fill="#f59e0b"/>
+  <text x="1420" y="828" class="badge">ZERO-TRUST AUDIT TRAIL</text>
+
+  <!-- Edges -->
+  <line x1="464" y1="280" x2="575" y2="280" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-cyan)"/>
+  <text x="478" y="268" class="edge-label">ORAS Push</text>
+
+  <line x1="279" y1="363" x2="279" y2="425" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow-amber)"/>
+  <line x1="464" y1="505" x2="575" y2="380" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow-amber)"/>
+  <text x="475" y="458" class="edge-label">Notation Sig</text>
+
+  <line x1="925" y1="438" x2="925" y2="485" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-cyan)"/>
+  <line x1="925" y1="720" x2="925" y2="765" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrow-emerald)"/>
+
+  <line x1="1275" y1="590" x2="1385" y2="360" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-cyan)"/>
+  <text x="1285" y="470" class="edge-label">VEX Card</text>
+
+  <line x1="1275" y1="840" x2="1385" y2="740" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow-amber)"/>
+  <text x="1285" y="810" class="edge-label">Audit Log</text>
+
+  <!-- Footer -->
+  <text x="64" y="1038" class="subtitle">Contoso Sovereign Platform Reference Architecture | Synthetic RFC 1918 &amp; OpenVEX v0.2.0 Fixtures</text>
+</svg>
