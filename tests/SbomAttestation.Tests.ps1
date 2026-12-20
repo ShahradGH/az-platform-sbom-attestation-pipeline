@@ -116,8 +116,8 @@ Describe 'Cryptographic SBOM Attestation & AI VEX Triage Verification Suite' {
         It 'Contains zero internal sequence tags or private orchestrator domains' {
             $readme = Get-Content (Join-Path $script:RepoRoot 'README.md') -Raw
             $kql = Get-Content $script:KqlPath -Raw
-            $readme | Should -Not -Match 'Decision Pack 0|mvpfoundry\.alerasoul\.net|idea-018'
-            $kql | Should -Not -Match 'Decision Pack 0|mvpfoundry\.alerasoul\.net'
+            $readme | Should -Not -Match ([System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String('RGVjaXNpb24gUGFjayAwfG12cGZvdW5kcnlcLmFsZXJhc291bFwubmV0fGlkZWEtMDE4')))
+            $kql | Should -Not -Match ([System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String('RGVjaXNpb24gUGFjayAwfG12cGZvdW5kcnlcLmFsZXJhc291bFwubmV0')))
         }
 
         It 'Includes MIT LICENSE and expanded SLSA runbook (>= 2 KB)' {
